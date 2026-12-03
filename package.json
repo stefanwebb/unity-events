@@ -1,0 +1,30 @@
+{
+  "name": "com.stefanwebb.events",
+  "version": "1.0.0",
+  "displayName": "Event Bus",
+  "description": "A global, allocation-free publish/subscribe event bus. Any script raises an IEvent struct and every subscriber to that type receives it. Includes an Event Bus Debugger window (Window > Analysis > Event Bus Debugger) that lists event types, subscribers, raise counts and leaked subscriptions.",
+  "unity": "6000.0",
+  "license": "CC-BY-SA-4.0",
+  "author": {
+    "name": "Stefan Webb"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stefanwebb/unity-events.git"
+  },
+  "documentationUrl": "https://github.com/stefanwebb/unity-events#readme",
+  "changelogUrl": "https://github.com/stefanwebb/unity-events/blob/main/CHANGELOG.md",
+  "keywords": [
+    "events",
+    "event bus",
+    "pub/sub",
+    "messaging"
+  ],
+  "samples": [
+    {
+      "displayName": "Button Click",
+      "description": "A uGUI button raises a ButtonClickedEvent and a separate component logs it to the Console. Uses uGUI, TextMesh Pro and the Input System.",
+      "path": "Samples~/ButtonClick"
+    }
+  ]
+}
