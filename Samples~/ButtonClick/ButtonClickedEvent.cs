@@ -1,5 +1,5 @@
-// © 2025–2026, Stefan Webb. Some Rights Reserved.
-// Licensed under CC BY-SA 4.0
+// Copyright (c) 2025–2026 Stefan Webb
+// Licensed under the MIT License. See LICENSE.md in the package root.
 //
 // Example event: raised on the EventBus whenever a UI button is clicked.
 // Events are small structs that implement IEvent; they carry whatever data

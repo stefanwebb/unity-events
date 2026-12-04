@@ -1,5 +1,5 @@
-// © 2025–2026, Stefan Webb. Some Rights Reserved.
-// Licensed under CC BY-SA 4.0
+// Copyright (c) 2025–2026 Stefan Webb
+// Licensed under the MIT License. See LICENSE.md in the package root.
 //
 // Editor window that lists every event type on the EventBus, who is subscribed to it
 // and how many times it has been raised. Subscriptions whose target object has been

@@ -1,10 +1,10 @@
 {
   "name": "com.stefanwebb.events",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Event Bus",
   "description": "A global, allocation-free publish/subscribe event bus. Any script raises an IEvent struct and every subscriber to that type receives it. Includes an Event Bus Debugger window (Window > Analysis > Event Bus Debugger) that lists event types, subscribers, raise counts and leaked subscriptions.",
   "unity": "6000.0",
-  "license": "CC-BY-SA-4.0",
+  "license": "MIT",
   "author": {
     "name": "Stefan Webb"
   },

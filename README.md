@@ -51,3 +51,9 @@ Input System package.
   `https://github.com/stefanwebb/unity-events.git`, or add
   `"com.stefanwebb.events": "https://github.com/stefanwebb/unity-events.git"` to
   `Packages/manifest.json`. Append `#v1.0.0` to pin a release.
+
+## License
+
+MIT; see [LICENSE.md](LICENSE.md). `EventBus.cs` is adapted from
+[GenericEventBus](https://github.com/PeturDarri/GenericEventBus) by Pétur Darri
+Pétursson (MIT); see [Third-Party Notices.txt](Third-Party%20Notices.txt).

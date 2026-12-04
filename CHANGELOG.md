@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.1] - 2026-12-03
+
+### Changed
+- Relicensed under the MIT License (previously CC BY-SA 4.0).
+
+### Added
+- `Third-Party Notices.txt` with the MIT notice for GenericEventBus, which
+  `EventBus.cs` is adapted from.
+
 ## [1.0.0] - 2026-12-03
 
 ### Changed

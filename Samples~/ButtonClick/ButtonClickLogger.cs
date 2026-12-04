@@ -1,5 +1,5 @@
-// © 2025–2026, Stefan Webb. Some Rights Reserved.
-// Licensed under CC BY-SA 4.0
+// Copyright (c) 2025–2026 Stefan Webb
+// Licensed under the MIT License. See LICENSE.md in the package root.
 //
 // Example subscriber: logs every ButtonClickedEvent to the Console.
 // It can live on any GameObject; it has no reference to the button.

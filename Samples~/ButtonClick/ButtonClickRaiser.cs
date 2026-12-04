@@ -1,5 +1,5 @@
-// © 2025–2026, Stefan Webb. Some Rights Reserved.
-// Licensed under CC BY-SA 4.0
+// Copyright (c) 2025–2026 Stefan Webb
+// Licensed under the MIT License. See LICENSE.md in the package root.
 //
 // Example publisher: put this next to a uGUI Button. Each click raises a
 // ButtonClickedEvent on the EventBus. The button doesn't know or care who listens.

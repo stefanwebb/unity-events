@@ -1,11 +1,12 @@
-// © 2025–2026, Stefan Webb. Some Rights Reserved.
-// Licensed under CC BY-SA 4.0
+// Copyright (c) 2025–2026 Stefan Webb
+// Licensed under the MIT License. See LICENSE.md in the package root.
 //
 // Global, allocation-free publish/subscribe bus. Any script raises an IEvent
 // struct; every subscriber to that struct type receives it, in subscription order.
 // Events raised from inside a handler are queued and delivered once the current
 // event has reached all its subscribers, so delivery is always one event at a time.
-// Adapted from the GenericEventBus library that this package previously vendored.
+// Adapted from GenericEventBus (c) 2021 Pétur Darri Pétursson, MIT License;
+// see "Third-Party Notices.txt" in the package root.
 
 using System;
 using System.Collections.Generic;
