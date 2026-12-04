@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.2] - 2026-12-03
+
+### Changed
+- Renamed the product to **Zero-Alloc Events** (`displayName`). The package ID
+  `com.stefanwebb.events` and the `StefanWebb.Events` namespace are unchanged.
+
 ## [1.0.1] - 2026-12-03
 
 ### Changed

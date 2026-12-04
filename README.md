@@ -1,6 +1,6 @@
-<img src="Documentation~/logo.svg" width="96" height="96" alt="Event Bus logo">
+<img src="Documentation~/logo.svg" width="96" height="96" alt="Zero-Alloc Events logo">
 
-# Event Bus (`com.stefanwebb.events`)
+# Zero-Alloc Events (`com.stefanwebb.events`)
 
 A global, allocation-free publish/subscribe event bus for Unity.
 
